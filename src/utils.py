@@ -3,7 +3,7 @@
 UTILITY MODULE: TEMPORAL SMOOTHING, AR HUD OVERLAY, AND EVALUATION VISUALIZATION
 Project: ASL Sign Language to English Translator
 Course: Machine Learning (AI-3202) - Complex Computing Activity (Lab 14)
-Dawood University of Engineering & Technology, Batch 2023
+Dawood University of Engineering & Technology, Batch 2024
 =============================================================================
 This module integrates:
   - Lab 13 / Lab 14: Real-time Temporal Frame-Smoothing Engine using collections.deque & Counter

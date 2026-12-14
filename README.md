@@ -348,7 +348,7 @@ ALL 7 VERIFICATION TESTS PASSED SUCCESSFULLY! [100% OK]
   * Muhammad Rizwan
   * Muhammad Zaid
   * Abdul Ahad
-* **Roll / Registration:** DUET Batch 2023-F
+* **Roll / Registration:** DUET Batch 2024-F
 * **Department:** Department of Artificial Intelligence
 * **University:** Dawood University of Engineering & Technology (DUET), Karachi
 * **Course:** Machine Learning (AI-3202) — Lab Complex Computing Activity (Lab 14)

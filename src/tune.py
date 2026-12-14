@@ -3,7 +3,7 @@
 HYPERPARAMETER TUNING ENGINE (Labs 06 & 08 Alignment)
 Project: ASL Sign Language to English Translator
 Course: Machine Learning (AI-3202) - Complex Computing Activity (Lab 14)
-Dawood University of Engineering & Technology, Batch 2023
+Dawood University of Engineering & Technology, Batch 2024
 =============================================================================
 This module integrates:
   - Lab 06 Task 4: Hyperparameter Tuning of Support Vector Machine (SVM)

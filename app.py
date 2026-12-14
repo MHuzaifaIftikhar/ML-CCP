@@ -3,7 +3,7 @@
 LAB 13 INTEGRATION: REAL-TIME ASL GESTURE RECOGNITION & AR UI OVERLAY
 Project: ASL Sign Language to English Translator
 Course: Machine Learning (AI-3202) - Complex Computing Activity (Lab 14)
-Dawood University of Engineering & Technology, Batch 2023
+Dawood University of Engineering & Technology, Batch 2024
 =============================================================================
 Dual-Dataset Live Webcam Translator:
   - Supports switching between KAGGLE BENCHMARK (clean) and CUSTOM LAB (webcam) models

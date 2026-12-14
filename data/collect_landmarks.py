@@ -3,7 +3,7 @@
 INTERACTIVE WEBCAM ASL DATASET COLLECTOR
 Project: ASL Sign Language to English Translator
 Course: Machine Learning (AI-3202) - Complex Computing Activity (Lab 14)
-Dawood University of Engineering and Technology, Batch 2023
+Dawood University of Engineering and Technology, Batch 2024
 =============================================================================
 This tool allows students and researchers to collect real-world custom ASL
 hand landmark datasets directly via webcam using MediaPipe Hands (Lab 13 Task 2).

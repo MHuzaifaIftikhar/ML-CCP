@@ -3,7 +3,7 @@
 LAB 01 INTEGRATION: DATA PREPROCESSING & NORMALIZATION
 Project: ASL Sign Language to English Translator
 Course: Machine Learning (AI-3202) - Complex Computing Activity (Lab 14)
-Dawood University of Engineering & Technology, Batch 2023
+Dawood University of Engineering & Technology, Batch 2024
 =============================================================================
 This module implements the complete preprocessing pipeline aligned with Lab 01:
   - Task 1: Dataset Cleaning & Missing Value Detection/Imputation

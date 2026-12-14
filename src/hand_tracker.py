@@ -3,7 +3,7 @@
 UNIFIED HAND TRACKER MODULE (Cross-Version MediaPipe Support)
 Project: ASL Sign Language to English Translator
 Course: Machine Learning (AI-3202) - Complex Computing Activity (Lab 14)
-Dawood University of Engineering & Technology, Batch 2023
+Dawood University of Engineering & Technology, Batch 2024
 =============================================================================
 This module provides a robust, cross-version hand landmark extraction wrapper:
   - Supports modern MediaPipe Tasks API (mediapipe.tasks.python.vision.HandLandmarker)

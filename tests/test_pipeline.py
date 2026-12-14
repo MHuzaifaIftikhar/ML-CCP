@@ -3,7 +3,7 @@
 AUTOMATED VERIFICATION SUITE
 Project: ASL Sign Language to English Translator
 Course: Machine Learning (AI-3202) - Complex Computing Activity (Lab 14)
-Dawood University of Engineering & Technology, Batch 2023
+Dawood University of Engineering & Technology, Batch 2024
 =============================================================================
 Tests end-to-end components: config, dataset, preprocessing, models,
 temporal smoother, and AR HUD rendering.

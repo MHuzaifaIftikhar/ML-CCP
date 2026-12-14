@@ -3,7 +3,7 @@
 LABS 06 & 08 INTEGRATION: MODEL TRAINING, TUNING & COMPARATIVE EVALUATION
 Project: ASL Sign Language to English Translator
 Course: Machine Learning (AI-3202) - Complex Computing Activity (Lab 14)
-Dawood University of Engineering & Technology, Batch 2023
+Dawood University of Engineering & Technology, Batch 2024
 =============================================================================
 This module integrates:
   - Lab 01: Preprocessed dataset ingestion & scaling (Custom vs Kaggle Benchmark)

@@ -3,7 +3,7 @@
 SENTENCE SUGGESTION & TEXT-TO-SPEECH ENGINE (Lab 14 CCA Enhancement)
 Project: ASL Sign Language to English Translator
 Course: Machine Learning (AI-3202) - Complex Computing Activity
-Dawood University of Engineering & Technology, Batch 2023
+Dawood University of Engineering & Technology, Batch 2024
 =============================================================================
 Provides:
   1. SpeechEngine: Non-blocking, offline Windows Text-to-Speech synthesizer

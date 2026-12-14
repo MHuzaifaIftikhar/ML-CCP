@@ -3,7 +3,7 @@
 ASL HAND LANDMARK DATASET GENERATOR
 Project: ASL Sign Language to English Translator
 Course: Machine Learning (AI-3202) - Complex Computing Activity (Lab 14)
-Dawood University of Engineering & Technology, Batch 2023
+Dawood University of Engineering & Technology, Batch 2024
 =============================================================================
 This module generates a high-quality, physiologically accurate ASL landmark
 dataset (sign_landmarks.csv) covering all 26 English letters (A-Z).

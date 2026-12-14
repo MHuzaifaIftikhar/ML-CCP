@@ -3,7 +3,7 @@
 KAGGLE DATASET IMPORTER & LANDMARK EXTRACTOR
 Project: ASL Sign Language to English Translator
 Course: Machine Learning (AI-3202) - Complex Computing Activity (Lab 14)
-Dawood University of Engineering & Technology, Batch 2023
+Dawood University of Engineering & Technology, Batch 2024
 =============================================================================
 This utility seamlessly converts external Kaggle datasets into our project's
 standard 63-feature wrist-normalized landmark schema.

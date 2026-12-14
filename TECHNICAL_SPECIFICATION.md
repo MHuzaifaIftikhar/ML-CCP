@@ -1,7 +1,7 @@
 # Technical Specification & Viva Study Guide
 **Project:** Real-Time ASL Sign Language to English Translator (ML × AR)  
 **Course:** Machine Learning (Practical) — `AI-3202` | **Lab 14:** Complex Computing Activity (CCA)  
-**Institution:** Dawood University of Engineering & Technology (DUET), Karachi (Batch 2023-F)  
+**Institution:** Dawood University of Engineering & Technology (DUET), Karachi (Batch 2024-F)  
 
 ---
 

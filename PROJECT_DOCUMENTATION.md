@@ -2,8 +2,8 @@
 
 **Course:** Machine Learning (Practical) — `AI-3202` (Complex Computing Activity — Lab 14)  
 **Institution:** Dawood University of Engineering & Technology (DUET), Karachi  
-**Department:** Department of Artificial Intelligence (Batch 2023-F)  
-**Student:** Muhammad Huzaifa Iftikhar  
+**Department:** Department of Artificial Intelligence (Batch 2024-F)  
+**Group Members:** Muhammad Huzaifa Iftikhar, Muhammad Rizwan, Muhammad Zaid, Abdul Ahad  
 **Instructor:** Engr. Hamza Farooqui  
 
 ---
